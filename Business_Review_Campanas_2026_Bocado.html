@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Business Review Campañas 2026 — Bocado Salumeria</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --bg:    #0f0f13;
+  --bg2:   #16161d;
+  --bg3:   #1e1e28;
+  --card:  #1a1a24;
+  --border:#2a2a3a;
+  --coral: #FE663D;
+  --mag:   #FF3D55;
+  --green: #22A96E;
+  --red:   #E84545;
+  --amber: #F39C12;
+  --gold:  #F8B76F;
+  --purple:#5C1A8A;
+  --teal:  #028090;
+  --text:  #F0F0F5;
+  --text2: #FFFFFF;
+  --muted: #8A8A9A;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:'Poppins',sans-serif;line-height:1.5;font-size:14px;}
+
+/* NAV */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(15,15,19,.97);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  padding:0 2rem;display:flex;align-items:center;gap:1.5rem;
+  height:52px;overflow-x:auto;
+}
+.nav-brand{font-weight:700;color:var(--coral);white-space:nowrap;font-size:.88rem;flex-shrink:0;}
+nav a{color:var(--muted);text-decoration:none;font-size:.78rem;white-space:nowrap;transition:color .2s;}
+nav a:hover{color:var(--text);}
+.nav-sep{width:4px;height:4px;background:var(--border);border-radius:50%;flex-shrink:0;}
+
+/* HERO */
+.hero{
+  background:linear-gradient(135deg,#1c0a06 0%,#0f0f13 55%,#0a0a10 100%);
+  border-bottom:1px solid var(--border);
+  padding:3rem 2rem 2.5rem;position:relative;overflow:hidden;
+}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--coral),var(--mag));}
+.hero-inner{max-width:1200px;margin:0 auto;}
+.hero-badge{
+  display:inline-block;
+  background:linear-gradient(135deg,var(--coral),var(--mag));
+  color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.hero h1{font-size:2rem;font-weight:800;color:var(--text2);letter-spacing:-.02em;margin-bottom:.3rem;}
+.hero .sub{color:var(--muted);font-size:.88rem;}
+.hero .note{
+  margin-top:.6rem;font-size:.72rem;color:var(--muted);
+  background:var(--bg3);display:inline-block;padding:.2rem .65rem;
+  border-radius:4px;border:1px solid var(--border);
+}
+
+/* KPI STRIP */
+.kpi-strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:1px;background:var(--border);
+  border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+}
+.kpi-cell{background:var(--bg2);padding:1.2rem 1.5rem;text-align:center;}
+.kl{font-size:.66rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin-bottom:.3rem;}
+.kv{font-size:1.55rem;font-weight:800;color:var(--text2);}
+.ks{font-size:.72rem;margin-top:.2rem;color:var(--muted);}
+.kd{font-size:.76rem;margin-top:.25rem;font-weight:600;}
+.up{color:var(--green);}
+.dn{color:var(--red);}
+
+/* SECTION WRAPPER */
+.sw{max-width:1200px;margin:0 auto;padding:2.5rem 2rem;}
+.st{font-size:1.18rem;font-weight:700;color:var(--text2);border-left:3px solid var(--coral);padding-left:.75rem;margin-bottom:1.5rem;}
+.ss{font-size:.8rem;color:var(--muted);margin-top:.2rem;font-weight:400;}
+
+/* TABS */
+.tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+.tb{
+  padding:.38rem 1rem;border-radius:6px;font-size:.8rem;font-weight:600;
+  border:1px solid var(--border);background:var(--bg2);color:var(--muted);
+  cursor:pointer;transition:all .2s;font-family:'Poppins',sans-serif;
+}
+.tb:hover{border-color:var(--coral);color:var(--text);}
+.tb.on{background:linear-gradient(135deg,var(--coral),var(--mag));border-color:transparent;color:#fff;}
+.tp{display:none;}
+.tp.on{display:block;}
+
+/* EVOLUTION */
+.evo-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:2rem;}
+@media(max-width:680px){.evo-grid{grid-template-columns:1fr;}}
+.cc{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.25rem;}
+.ct{font-size:.78rem;font-weight:700;color:var(--text2);margin-bottom:1rem;text-transform:uppercase;letter-spacing:.06em;}
+
+.evo-month{font-size:.7rem;color:var(--muted);font-weight:700;margin-bottom:.4rem;letter-spacing:.04em;}
+.evo-month+.evo-month,.evo-row+.evo-month{margin-top:.9rem;}
+.evo-row{display:flex;align-items:center;gap:.65rem;margin-bottom:3px;}
+.evo-lbl{font-size:.66rem;color:var(--muted);width:42px;flex-shrink:0;}
+.evo-track{flex:1;background:var(--bg3);border-radius:3px;height:13px;overflow:hidden;}
+.evo-bar-pro{height:13px;border-radius:3px;background:linear-gradient(90deg,var(--purple),#9333ea);}
+.evo-bar-nopro{height:13px;border-radius:3px;background:linear-gradient(90deg,var(--coral),var(--mag));}
+.evo-val{font-size:.7rem;font-weight:700;color:var(--text2);width:64px;flex-shrink:0;text-align:right;}
+.evo-legend{display:flex;gap:1rem;margin-top:.9rem;flex-wrap:wrap;}
+.legend-dot{width:10px;height:10px;border-radius:2px;display:inline-block;vertical-align:middle;margin-right:3px;}
+
+/* MINI TABLE */
+.mt{width:100%;border-collapse:collapse;font-size:.78rem;}
+.mt th{color:var(--muted);font-size:.64rem;text-transform:uppercase;letter-spacing:.07em;padding:.42rem .5rem;border-bottom:1px solid var(--border);white-space:nowrap;}
+.mt td{padding:.48rem .5rem;border-bottom:1px solid var(--border);}
+.mt tr:last-child td{border-bottom:none;font-weight:700;color:var(--text2);background:var(--bg3);}
+.dot-p{width:7px;height:7px;border-radius:50%;background:var(--purple);display:inline-block;margin-right:4px;vertical-align:middle;}
+.dot-n{width:7px;height:7px;border-radius:50%;background:var(--coral);display:inline-block;margin-right:4px;vertical-align:middle;}
+
+/* CAMPAIGNS */
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem;}
+.ccard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.2rem;transition:border-color .2s;}
+.ccard:hover{border-color:var(--coral);}
+.chead{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:.8rem;}
+.cname{font-weight:600;font-size:.88rem;color:var(--text);line-height:1.3;}
+.cdate{font-size:.68rem;color:var(--muted);margin-top:.2rem;}
+.cbadge{flex-shrink:0;margin-left:.5rem;padding:.18rem .55rem;border-radius:999px;font-size:.67rem;font-weight:700;white-space:nowrap;}
+.bp{background:rgba(92,26,138,.25);color:#C084FC;border:1px solid rgba(92,26,138,.45);}
+.bn{background:rgba(254,102,61,.15);color:var(--coral);border:1px solid rgba(254,102,61,.3);}
+.cstats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.45rem;}
+.cstats2{display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin-top:.45rem;}
+.sl{font-size:.62rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);}
+.sv{font-size:.96rem;font-weight:700;color:var(--text2);margin-top:.05rem;}
+.roi-wrap{margin-top:.8rem;}
+.roi-hd{display:flex;justify-content:space-between;font-size:.68rem;color:var(--muted);margin-bottom:.25rem;}
+.roi-track{background:var(--bg3);border-radius:999px;height:5px;}
+.roi-fill{height:5px;border-radius:999px;}
+.rf-g{background:linear-gradient(90deg,var(--green),#86efac);}
+.rf-a{background:linear-gradient(90deg,var(--amber),#fcd34d);}
+.rf-c{background:linear-gradient(90deg,var(--coral),var(--mag));}
+.ctip{margin-top:.55rem;font-size:.67rem;color:var(--muted);background:var(--bg3);border-radius:4px;padding:.28rem .55rem;}
+
+/* INSIGHT BAR */
+.insight{
+  background:var(--bg2);border:1px solid var(--border);border-left:3px solid var(--gold);
+  padding:.8rem 1rem;border-radius:0 8px 8px 0;margin-top:1.25rem;
+  font-size:.8rem;color:var(--muted);display:flex;gap:.5rem;align-items:flex-start;
+}
+.insight strong{color:var(--gold);}
+
+/* PRODUCTS TABLE */
+ptable-wrap{overflow-x:auto;}
+table.pt{width:100%;border-collapse:collapse;font-size:.78rem;}
+table.pt th{
+  font-size:.63rem;text-transform:uppercase;letter-spacing:.07em;
+  color:var(--muted);padding:.5rem .65rem;text-align:left;
+  border-bottom:1px solid var(--border);white-space:nowrap;background:var(--bg2);
+}
+table.pt td{padding:.5rem .65rem;border-bottom:1px solid var(--border);vertical-align:middle;}
+table.pt tr:last-child td{border-bottom:none;}
+table.pt tbody tr:hover td{background:rgba(255,255,255,.015);}
+
+.tag-top{background:rgba(254,102,61,.15);color:var(--coral);border:1px solid rgba(254,102,61,.3);padding:.12rem .45rem;border-radius:999px;font-size:.65rem;font-weight:700;}
+.tag-nice{background:rgba(2,128,144,.15);color:var(--teal);border:1px solid rgba(2,128,144,.3);padding:.12rem .45rem;border-radius:999px;font-size:.65rem;font-weight:700;}
+.tag-con{color:var(--amber);font-weight:700;font-size:.78rem;}
+.tag-sin{color:var(--muted);font-size:.78rem;}
+.tag-bs{color:var(--coral);font-size:.64rem;font-weight:700;background:rgba(254,102,61,.1);border:1px solid rgba(254,102,61,.2);padding:.1rem .38rem;border-radius:4px;white-space:nowrap;}
+.tag-turbo{color:#4ade80;font-size:.64rem;font-weight:700;background:rgba(74,222,128,.1);border:1px solid rgba(74,222,128,.2);padding:.1rem .38rem;border-radius:4px;white-space:nowrap;}
+.score-row{display:flex;align-items:center;gap:.35rem;}
+.score-num{font-size:.72rem;font-weight:700;color:var(--text2);width:30px;}
+.score-bg{flex:1;height:4px;background:var(--bg3);border-radius:999px;min-width:36px;}
+.score-fg{height:4px;border-radius:999px;background:linear-gradient(90deg,var(--coral),var(--mag));}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-brand">🫒 Bocado Salumeria — Campañas 2026</span>
+  <span class="nav-sep"></span>
+  <a href="#evolucion">Evolución</a>
+  <a href="#campanas">Campañas</a>
+  <a href="#productos">Productos</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Business Review · Campañas 2026</div>
+    <h1>Bocado Salumeria &amp; Turbo</h1>
+    <p class="sub">Análisis mensual de campañas con descuento · Abr–Jun 2026 · Planning FX</p>
+    <p class="note">Métricas de campañas con Markdown activo · Diferencia Con / Sin Promoción </p>
+  </div>
+</div>
+
+<!-- KPI STRIP -->
+<div class="kpi-strip">
+  <div class="kpi-cell">
+    <div class="kl">Sales Total (con MD)</div>
+    <div class="kv">$2,386</div>
+    <div class="ks">Abr–Jun 2026 (acum.)</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kl">Markdown Invertido</div>
+    <div class="kv">$520</div>
+    <div class="ks">Inversión aliado</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kl">Órdenes con MD</div>
+    <div class="kv">101</div>
+    <div class="ks">Acumulado Abr–Jun</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kl">ROI Promedio</div>
+    <div class="kv">4.6x</div>
+    <div class="ks">Weighted average</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kl">AOV con MD</div>
+    <div class="kv">$23.6</div>
+    <div class="ks">Ticket promedio</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kl">Segmento dominante</div>
+    <div class="kv" style="font-size:1.1rem;color:#C084FC;">PRO</div>
+    <div class="ks">94% de las Sales con MD</div>
+  </div>
+</div>
+
+<!-- EVOLUCIÓN MENSUAL -->
+<div id="evolucion" style="background:var(--bg);">
+  <div class="sw">
+    <div class="st">Evolución Mensual
+      <div class="ss">Sales con MD y Markdown por mes · PRO vs NO PRO</div>
+    </div>
+
+    <div class="evo-grid">
+      <!-- Bar chart -->
+      <div class="cc">
+        <div class="ct">Sales por Mes (USD)</div>
+
+        <div class="evo-month">ABR 2026</div>
+        <div class="evo-row">
+          <div class="evo-lbl">PRO</div>
+          <div class="evo-track"><div class="evo-bar-pro" style="width:69%;"></div></div>
+          <div class="evo-val">$861</div>
+        </div>
+        <div class="evo-row">
+          <div class="evo-lbl">NO PRO</div>
+          <div class="evo-track"><div class="evo-bar-nopro" style="width:4%;"></div></div>
+          <div class="evo-val">$53</div>
+        </div>
+
+        <div class="evo-month">MAY 2026</div>
+        <div class="evo-row">
+          <div class="evo-lbl">PRO</div>
+          <div class="evo-track"><div class="evo-bar-pro" style="width:100%;"></div></div>
+          <div class="evo-val">$1,246</div>
+        </div>
+        <div class="evo-row">
+          <div class="evo-lbl">NO PRO</div>
+          <div class="evo-track"><div class="evo-bar-nopro" style="width:6%;"></div></div>
+          <div class="evo-val">$75</div>
+        </div>
+
+        <div class="evo-month">JUN 2026 <span style="color:var(--amber);font-size:.62rem;">(parcial)</span></div>
+        <div class="evo-row">
+          <div class="evo-lbl">PRO</div>
+          <div class="evo-track"><div class="evo-bar-pro" style="width:12%;"></div></div>
+          <div class="evo-val">$151</div>
+        </div>
+
+        <div class="evo-legend">
+          <span style="font-size:.68rem;color:var(--muted);"><span class="legend-dot" style="background:var(--purple);"></span>PRO (Prime)</span>
+          <span style="font-size:.68rem;color:var(--muted);"><span class="legend-dot" style="background:var(--coral);"></span>NO PRO</span>
+        </div>
+      </div>
+
+      <!-- Summary table -->
+      <div class="cc">
+        <div class="ct">Resumen Mensual</div>
+        <table class="mt">
+          <thead>
+            <tr>
+              <th>Mes</th>
+              <th>Segmento</th>
+              <th style="text-align:right;">Sales</th>
+              <th style="text-align:right;">MD $</th>
+              <th style="text-align:right;">Órd.</th>
+              <th style="text-align:right;">ROI</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Abr</td>
+              <td><span class="dot-p"></span>PRO</td>
+              <td style="text-align:right;font-weight:600;color:var(--text2);">$861</td>
+              <td style="text-align:right;">$167</td>
+              <td style="text-align:right;">29</td>
+              <td style="text-align:right;color:var(--green);font-weight:700;">4.9x</td>
+            </tr>
+            <tr>
+              <td>Abr</td>
+              <td><span class="dot-n"></span>NO PRO</td>
+              <td style="text-align:right;font-weight:600;color:var(--text2);">$53</td>
+              <td style="text-align:right;">$13</td>
+              <td style="text-align:right;">2</td>
+              <td style="text-align:right;color:var(--amber);font-weight:700;">4.0x</td>
+            </tr>
+            <tr>
+              <td>May</td>
+              <td><span class="dot-p"></span>PRO</td>
+              <td style="text-align:right;font-weight:600;color:var(--text2);">$1,246</td>
+              <td style="text-align:right;">$274</td>
+              <td style="text-align:right;">61</td>
+              <td style="text-align:right;color:var(--green);font-weight:700;">4.6x</td>
+            </tr>
+            <tr>
+              <td>May</td>
+              <td><span class="dot-n"></span>NO PRO</td>
+              <td style="text-align:right;font-weight:600;color:var(--text2);">$75</td>
+              <td style="text-align:right;">$33</td>
+              <td style="text-align:right;">2</td>
+              <td style="text-align:right;color:var(--amber);font-weight:700;">5.6x</td>
+            </tr>
+            <tr>
+              <td>Jun*</td>
+              <td><span class="dot-p"></span>PRO</td>
+              <td style="text-align:right;font-weight:600;color:var(--text2);">$151</td>
+              <td style="text-align:right;">$31</td>
+              <td style="text-align:right;">7</td>
+              <td style="text-align:right;color:var(--green);font-weight:700;">4.8x</td>
+            </tr>
+            <tr>
+              <td colspan="2"><strong>TOTAL</strong></td>
+              <td style="text-align:right;"><strong>$2,386</strong></td>
+              <td style="text-align:right;"><strong>$518</strong></td>
+              <td style="text-align:right;"><strong>101</strong></td>
+              <td style="text-align:right;"><strong>4.6x</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-size:.68rem;color:var(--muted);margin-top:.6rem;">* Jun parcial al 09/jun/2026</p>
+      </div>
+    </div>
+
+    <!-- MoM growth bar -->
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.2rem;">
+      <div class="ct">MoM Growth · Sales PRO</div>
+      <div style="display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;">
+        <div style="text-align:center;">
+          <div style="font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;">Abr→May</div>
+          <div style="font-size:1.6rem;font-weight:800;color:var(--green);">+44.8%</div>
+          <div style="font-size:.7rem;color:var(--muted);">$861 → $1,246</div>
+        </div>
+        <div style="flex:1;height:2px;background:linear-gradient(90deg,var(--purple),var(--green));border-radius:999px;min-width:80px;"></div>
+        <div style="text-align:center;">
+          <div style="font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;">Ritmo diario May</div>
+          <div style="font-size:1.6rem;font-weight:800;color:var(--text2);">$40.2</div>
+          <div style="font-size:.7rem;color:var(--muted);">31 días</div>
+        </div>
+        <div style="flex:1;height:2px;background:var(--border);border-radius:999px;min-width:80px;"></div>
+        <div style="text-align:center;">
+          <div style="font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;">Ritmo diario Jun</div>
+          <div style="font-size:1.6rem;font-weight:800;color:var(--amber);">$16.8</div>
+          <div style="font-size:.7rem;color:var(--muted);">9 días · ↑ vs May día-a-día</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CAMPAÑAS POR MES -->
+<div id="campanas" style="background:var(--bg2);border-top:1px solid var(--border);">
+  <div class="sw">
+    <div class="st">Desempeño de Campañas por Mes
+      <div class="ss">Desglose por campaña · Solo órdenes con Markdown activo</div>
+    </div>
+
+    <div class="tabs">
+      <button class="tb on" data-ctab="abr" onclick="ctab(this,'abr')">Abril 2026</button>
+      <button class="tb" data-ctab="may" onclick="ctab(this,'may')">Mayo 2026</button>
+      <button class="tb" data-ctab="jun" onclick="ctab(this,'jun')">Junio 2026</button>
+    </div>
+
+    <!-- ABR -->
+    <div id="ctab-abr" class="tp on">
+      <div class="cg">
+
+        <div class="ccard">
+          <div class="chead">
+            <div><div class="cname">20% Off Paquete Torino</div><div class="cdate">Feb 2026 · Vigente · ALL</div></div>
+            <span class="cbadge bn">NO PRO</span>
+          </div>
+          <div class="cstats">
+            <div><div class="sl">Sales</div><div class="sv">$53.0</div></div>
+            <div><div class="sl">Markdown</div><div class="sv">$13.3</div></div>
+            <div><div class="sl">Órdenes</div><div class="sv">2</div></div>
+          </div>
+          <div class="cstats2">
+            <div><div class="sl">AOV</div><div class="sv">$26.5</div></div>
+            <div><div class="sl">Descuento</div><div class="sv">20%</div></div>
+          </div>
+          <div class="roi-wrap">
+            <div class="roi-hd"><span>ROI</span><span style="color:var(--amber);font-weight:700;">4.0x</span></div>
+            <div class="roi-track"><div class="roi-fill rf-a" style="width:40%;"></div></div>
+          </div>
+        </div>
+
+        <div class="ccard">
+          <div class="chead">
+            <div><div class="cname">20% Off Paquete Palermo + Torino</div><div class="cdate">Feb 2026 · Vigente · PRIME_USERS</div></div>
+            <span class="cbadge bp">PRO</span>
+          </div>
+          <div class="cstats">
+            <div><div class="sl">Sales</div><div class="sv">$130.2</div></div>
+            <div><div class="sl">Markdown</div><div class="sv">$19.9</div></div>
+            <div><div class="sl">Órdenes</div><div class="sv">3</div></div>
+          </div>
+          <div class="cstats2">
+            <div><div class="sl">AOV</div><div class="sv">$43.4</div></div>
+            <div><div class="sl">Descuento</div><div class="sv">20%</div></div>
+          </div>
+          <div class="roi-wrap">
+            <div class="roi-hd"><span>ROI</span><span style="color:var(--green);font-weight:700;">6.5x</span></div>
+            <div class="roi-track"><div class="roi-fill rf-g" style="width:65%;"></div></div>
+          </div>
+        </div>
+
+        <div class="ccard">
+          <div class="chead">
+            <div><div class="cname">20% Off Focaccia Dúo: Verona &amp; Dolce</div><div class="cdate">Feb 2026 · Vigente · PRIME_USERS</div></div>
+            <span class="cbadge bp">PRO</span>
+          </div>
+          <div class="cstats">
+            <div><div class="sl">Sales</div><div class="sv">$26.5</div></div>
+            <div><div class="sl">Markdown</div><div class="sv">$6.6</div></div>
+            <div><div class="sl">Órdenes</div><div class="sv">1</div></div>
+          </div>
+          <div class="cstats2">
+            <div><div class="sl">AOV</div><div class="sv">$26.5</div></div>
+            <div><div class="sl">Descuento</div><div class="sv">20%</div></div>
+          </div>
+          <div class="roi-wrap">
+            <div class="roi-hd"><span>ROI</span><span style="color:var(--amber);font-weight:700;">4.0x</span></div>
+            <div class="roi-track"><div class="roi-fill rf-a" style="width:40%;"></div></div>
+          </div>
+        </div>
+
+        <div class="ccard">
+          <div class="chead">
+            <div><div class="cname">20% Off Paquetes Palermo, Siena, Torino</div><div class="cdate">Feb–Abr 2026 · Terminada · PRIME_USERS</div></div>
+            <span class="cbadge bp">PRO</span>
+          </div>
+          <div class="cstats">
+            <div><div class="sl">Sales</div><div class="sv">$60.8</div></div>
+            <div><div class="sl">Markdown</div><div class="sv">$6.6</div></div>
+            <div><div class="sl">Órdenes</div><div class="sv">1</div></div>
+          </div>
+          <div class="cstats2">
+            <div><div class="sl">AOV</div><div class="sv">$60.8</div></div>
+            <div><div class="sl">Descuento</div><div class="sv">20%</div></div>
+          </div>
+          <div class="roi-wrap">
+            <div class="roi-hd"><span>ROI</span><span style="color:var(--green);font-weight:700;">9.2x ⭐</span></div>
+            <div class="roi-track"><div class="roi-fill rf-g" style="width:92%;"></div></div>
+          </div>
+        </div>
+
+        <div class="ccard" style="border-color:rgba(92,26,138,.5);">
+          <div class="chead">
+            <div><div class="cname">20% Off Productos Seleccionados ⭐</div><div class="cdate">Abr 2026 · Vigente · PRIME_USERS</div></div>
+            <span class="cbadge bp">PRO</span>
+          </div>
+          <div class="cstats">
+            <div><div class="sl">Sales</div><div class="sv" style="color:var(--coral);">$643.3</div></div>
+            <div><div class="sl">Markdown</div><div class="sv">$134.9</div></div>
+            <div><div class="sl">Órdenes</div><div class="sv">24</div></div>
+          </div>
+          <div class="cstats2">
+            <div><div class="sl">AOV</div><div class="sv">$26.8</div></div>
+            <div><div class="sl">Descuento</div><div class="sv">20%</div></div>
+          </div>
+          <div class="roi-wrap">
+            <div class="roi-hd"><span>ROI</span><span style="color:var(--green);font-weight:700;">4.8x</span></div>
+            <div class="roi-track"><div class="roi-fill rf-g" style="width:48%;"></div></div>
+          </div>
+          <div class="ctip">Productos: Paq. Verona, Paq. Sorrento, Paq. Milano</div>
+        </div>
+
+      </div>
+      <div class="insight">
+        <span>💡</span>
+        <div><strong>Insight Abril:</strong> "20% Off Productos Seleccionados" concentró el <strong>70%</strong> de las Sales con MD del mes ($643 de $913). El mayor ROI lo generó Paquetes Palermo/Siena/Torino con <strong>9.2x</strong> gracias a su AOV alto ($60.8). Única campaña NO PRO con ROI de 4.0x.</div>
+      </div>
+    </div>
+
+    <!-- MAY -->
+    <div id="ctab-may" class="tp">
+      <div class="cg">
+
+        <div class="ccard" style="border-color:rgba(92,26,138,.5);">
+          <div class="chead">
+            <div><div class="cname">20% Off Productos Seleccionados · Prime ⭐</div><div class="cdate">Abr 2026 · Vigente · Clientes Prime</div></div>
+            <span class="cbadge bp">PRO</span>
+          </div>
+          <div class="cstats">
+            <div><div class="sl">Sales</div><div class="sv" style="color:var(--coral);">$1,229.5</div></div>
+            <div><div class="sl">Markdown</div><div class="sv">$270.2</div></div>
+            <div><div class="sl">Órdenes</div><div class="sv">60</div></div>
+          </div>
+          <div class="cstats2">
+            <div><div class="sl">AOV</div><div class="sv">$20.5</div></div>
+            <div><div class="sl">Descuento</div><div class="sv">20%</div></div>
+          </div>
+          <div class="roi-wrap">
+            <div class="roi-hd"><span>ROI</span><span style="color:var(--green);font-weight:700;">4.6x</span></div>
+            <div class="roi-track"><div class="roi-fill rf-g" style="width:46%;"></div></div>
+          </div>
+          <div class="ctip">Paq. Verona, Paq. Sorrento, Paq. Milano · Segmento: Prime</div>
+        </div>
+
+        <div class="ccard">
+          <div class="chead">
+            <div><div class="cname">20% Off Productos Seleccionados · No Prime</div><div class="cdate">Abr 2026 · Vigente</div></div>
+            <span class="cbadge bp">PRO</span>
+          </div>
+          <div class="cstats">
+            <div><div class="sl">Sales</div><div class="sv">$16.6</div></div>
+            <div><div class="sl">Markdown</div><div class="sv">$4.2</div></div>
+            <div><div class="sl">Órdenes</div><div class="sv">1</div></div>
+          </div>
+          <div class="cstats2">
+            <div><div class="sl">AOV</div><div class="sv">$16.6</div></div>
+            <div><div class="sl">Descuento</div><div class="sv">20%</div></div>
+          </div>
+          <div class="roi-wrap">
+            <div class="roi-hd"><span>ROI</span><span style="color:var(--amber);font-weight:700;">4.0x</span></div>
+            <div class="roi-track"><div class="roi-fill rf-a" style="width:40%;"></div></div>
+          </div>
+        </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="insight">
+        <span>💡</span>
+        <div><strong>Insight Mayo:</strong> Sales PRO crecieron <strong>+44.8% MoM</strong>. </div>
+      </div>
+    </div>
+
+    <!-- JUN -->
+    <div id="ctab-jun" class="tp">
+      <div class="cg">
+        <div class="ccard" style="border-color:rgba(92,26,138,.5);">
+          <div class="chead">
+            <div><div class="cname">20% Off Productos Seleccionados · Prime</div><div class="cdate">Abr 2026 · Vigente · Hasta 09 Jun</div></div>
+            <span class="cbadge bp">PRO</span>
+          </div>
+          <div class="cstats">
+            <div><div class="sl">Sales</div><div class="sv">$151.1</div></div>
+            <div><div class="sl">Markdown</div><div class="sv">$31.3</div></div>
+            <div><div class="sl">Órdenes</div><div class="sv">7</div></div>
+          </div>
+          <div class="cstats2">
+            <div><div class="sl">AOV</div><div class="sv">$21.6</div></div>
+            <div><div class="sl">Descuento</div><div class="sv">20%</div></div>
+          </div>
+          <div class="roi-wrap">
+            <div class="roi-hd"><span>ROI</span><span style="color:var(--green);font-weight:700;">4.8x</span></div>
+            <div class="roi-track"><div class="roi-fill rf-g" style="width:48%;"></div></div>
+          </div>
+          <div class="ctip">Mes parcial 1–9 Jun · Paquetes seleccionados vigentes</div>
+        </div>
+      </div>
+      <div class="insight">
+        <span>💡</span>
+        <div><strong>Insight Junio (parcial · 9 días):</strong> ROI estable en <strong>4.8x</strong>, ligeramente superior a Mayo. Ritmo diario de $16.8 Sales con MD (vs $40.2 en Mayo — mes completo). Sin campañas NO PRO activas en el periodo. Si el ritmo se mantiene, el mes cerraría en ~$520 de Sales con MD, superando Abril.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCTOS CON/SIN CAMPAÑA -->
+<div id="productos" style="background:var(--bg);border-top:1px solid var(--border);">
+  <div class="sw">
+    <div class="st">Productos: Con y Sin Campaña
+      <div class="ss">Clasificación Top / Nice · Bocado Salumeria &amp; Turbo · May–Jun 2026 · Sales = Precio × Unidades vendidas</div>
+    </div>
+
+    <div class="tabs" id="prod-tabs">
+      <button class="tb on" data-pf="todos" onclick="pfilter(this,'todos')">Todos</button>
+      <button class="tb" data-pf="con" onclick="pfilter(this,'con')">✓ Con Campaña</button>
+      <button class="tb" data-pf="sin" onclick="pfilter(this,'sin')">Sin Campaña</button>
+      <button class="tb" data-pf="bs" onclick="pfilter(this,'bs')">Bocado</button>
+      <button class="tb" data-pf="turbo" onclick="pfilter(this,'turbo')">Turbo</button>
+    </div>
+
+    <div style="overflow-x:auto;">
+      <table class="pt">
+        <thead>
+          <tr>
+            <th>Marca</th>
+            <th>Producto</th>
+            <th>Mes</th>
+            <th>Clasificación</th>
+            <th>Campaña</th>
+            <th style="text-align:right;">Sales (MXN)</th>
+            <th style="text-align:right;">Unidades</th>
+            <th style="text-align:right;">Precio</th>
+            <th style="text-align:right;">CVR</th>
+            <th style="text-align:right;">Tráfico</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody id="ptbody"></tbody>
+      </table>
+    </div>
+
+    <div class="insight" style="margin-top:1.5rem;">
+      <span>💡</span>
+      <div>
+        <strong>Con Campaña (Bocado):</strong> Los 3 Paquetes (Verona, Sorrento, Milano) promedian <strong>CVR 36%</strong> en Jun — por encima de la mayoría de productos sin descuento. Paquete Verona subió de Nice a <strong>Top</strong> entre Mayo y Junio.
+        &nbsp;·&nbsp;
+        <strong>Sin Campaña:</strong> <strong>Florencia lidera</strong> ambas marcas con Score 1.0 y CVR >40%. Turbo sin campañas activas muestra CVR consistentemente superior a su contraparte BS, señal de alta demanda latente.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ─── Campaign tabs ────────────────────────────────────────────────────────────
+function ctab(btn, id) {
+  document.querySelectorAll('[data-ctab]').forEach(b => b.classList.remove('on'));
+  document.querySelectorAll('.tp[id^="ctab-"]').forEach(p => p.classList.remove('on'));
+  btn.classList.add('on');
+  document.getElementById('ctab-' + id).classList.add('on');
+}
+
+// ─── Products data ────────────────────────────────────────────────────────────
+const prods = [
+  // Bocado Salumeria – Mayo
+  {b:'BS', n:'Florencia',       m:'May', c:'Top',  promo:false, s:7245,  u:23, p:315, cvr:.3928, tr:133, sc:1.000},
+  {b:'BS', n:'Verona',          m:'May', c:'Top',  promo:false, s:3540,  u:12, p:295, cvr:.2458, tr:101, sc:0.607},
+  {b:'BS', n:'Genova',          m:'May', c:'Top',  promo:false, s:2950,  u:10, p:295, cvr:.2317, tr:97,  sc:0.534},
+  {b:'BS', n:'Sorrento',        m:'May', c:'Top',  promo:false, s:2320,  u:8,  p:290, cvr:.2096, tr:104, sc:0.479},
+  {b:'BS', n:'Milan',           m:'May', c:'Top',  promo:false, s:2360,  u:8,  p:295, cvr:.1921, tr:87,  sc:0.457},
+  {b:'BS', n:'Roma',            m:'May', c:'Top',  promo:false, s:1540,  u:7,  p:220, cvr:.2161, tr:63,  sc:0.391},
+  {b:'BS', n:'Paquete Verona',  m:'May', c:'Nice', promo:true,  s:2100,  u:6,  p:350, cvr:.3489, tr:50,  sc:0.322},
+  {b:'BS', n:'Paquete Milano',  m:'May', c:'Nice', promo:true,  s:1400,  u:4,  p:350, cvr:.4482, tr:31,  sc:0.265},
+  {b:'BS', n:'Napoles',         m:'May', c:'Nice', promo:false, s:1040,  u:4,  p:260, cvr:.1774, tr:47,  sc:0.280},
+  // Bocado Salumeria – Junio
+  {b:'BS', n:'Florencia',       m:'Jun', c:'Top',  promo:false, s:5985,  u:19, p:315, cvr:.4052, tr:109, sc:1.000},
+  {b:'BS', n:'Verona',          m:'Jun', c:'Top',  promo:false, s:4720,  u:16, p:295, cvr:.2716, tr:92,  sc:0.829},
+  {b:'BS', n:'Genova',          m:'Jun', c:'Top',  promo:false, s:4130,  u:14, p:295, cvr:.3250, tr:75,  sc:0.738},
+  {b:'BS', n:'Paquete Verona',  m:'Jun', c:'Top',  promo:true,  s:4200,  u:12, p:350, cvr:.3275, tr:57,  sc:0.677},
+  {b:'BS', n:'Sorrento',        m:'Jun', c:'Top',  promo:false, s:3480,  u:12, p:290, cvr:.2559, tr:88,  sc:0.672},
+  {b:'BS', n:'Roma',            m:'Jun', c:'Top',  promo:false, s:2200,  u:10, p:220, cvr:.4292, tr:46,  sc:0.492},
+  {b:'BS', n:'Napoles',         m:'Jun', c:'Nice', promo:false, s:1300,  u:5,  p:260, cvr:.2576, tr:43,  sc:0.342},
+  {b:'BS', n:'Paquete Sorrento',m:'Jun', c:'Nice', promo:true,  s:1725,  u:5,  p:345, cvr:.3153, tr:34,  sc:0.344},
+  {b:'BS', n:'Milan',           m:'Jun', c:'Nice', promo:false, s:1475,  u:5,  p:295, cvr:.1449, tr:63,  sc:0.407},
+  // Bocado Turbo – Mayo
+  {b:'T',  n:'Florencia',       m:'May', c:'Top',  promo:false, s:5985,  u:19, p:315, cvr:.4877, tr:78,  sc:1.000},
+  {b:'T',  n:'Genova',          m:'May', c:'Top',  promo:false, s:4720,  u:16, p:295, cvr:.4808, tr:54,  sc:0.804},
+  {b:'T',  n:'Verona',          m:'May', c:'Top',  promo:false, s:4130,  u:14, p:295, cvr:.4132, tr:59,  sc:0.752},
+  {b:'T',  n:'Sorrento',        m:'May', c:'Top',  promo:false, s:2030,  u:7,  p:290, cvr:.3830, tr:44,  sc:0.467},
+  {b:'T',  n:'Milan',           m:'May', c:'Nice', promo:false, s:1475,  u:5,  p:295, cvr:.2541, tr:39,  sc:0.378},
+  {b:'T',  n:'Napoles',         m:'May', c:'Nice', promo:false, s:780,   u:3,  p:260, cvr:.1429, tr:35,  sc:0.289},
+  {b:'T',  n:'Roma',            m:'May', c:'Nice', promo:false, s:880,   u:4,  p:220, cvr:.2168, tr:24,  sc:0.273},
+  // Bocado Turbo – Junio
+  {b:'T',  n:'Florencia',       m:'Jun', c:'Top',  promo:false, s:5985,  u:19, p:315, cvr:.5125, tr:66,  sc:1.000},
+  {b:'T',  n:'Verona',          m:'Jun', c:'Top',  promo:false, s:3835,  u:13, p:295, cvr:.5299, tr:36,  sc:0.664},
+  {b:'T',  n:'Genova',          m:'Jun', c:'Top',  promo:false, s:2655,  u:9,  p:295, cvr:.3254, tr:49,  sc:0.564},
+  {b:'T',  n:'Milan',           m:'Jun', c:'Top',  promo:false, s:2360,  u:8,  p:295, cvr:.3593, tr:45,  sc:0.512},
+  {b:'T',  n:'Sorrento',        m:'Jun', c:'Top',  promo:false, s:2320,  u:8,  p:290, cvr:.3497, tr:40,  sc:0.489},
+  {b:'T',  n:'Roma',            m:'Jun', c:'Nice', promo:false, s:1320,  u:6,  p:220, cvr:.5095, tr:22,  sc:0.359},
+  {b:'T',  n:'Napoles',         m:'Jun', c:'Nice', promo:false, s:1040,  u:4,  p:260, cvr:.2258, tr:27,  sc:0.311},
+];
+
+function pfilter(btn, f) {
+  document.querySelectorAll('#prod-tabs .tb').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  let rows = prods;
+  if (f === 'con')   rows = prods.filter(p => p.promo);
+  if (f === 'sin')   rows = prods.filter(p => !p.promo);
+  if (f === 'bs')    rows = prods.filter(p => p.b === 'BS');
+  if (f === 'turbo') rows = prods.filter(p => p.b === 'T');
+  renderProds(rows);
+}
+
+function renderProds(rows) {
+  const body = document.getElementById('ptbody');
+  body.innerHTML = rows.map(p => {
+    const brand  = p.b === 'BS' ? '<span class="tag-bs">Bocado</span>' : '<span class="tag-turbo">Turbo</span>';
+    const cls    = p.c === 'Top' ? '<span class="tag-top">Top</span>' : '<span class="tag-nice">Nice</span>';
+    const promo  = p.promo ? '<span class="tag-con">✓ Con MD</span>' : '<span class="tag-sin">Sin MD</span>';
+    const cvrCol = p.cvr >= .35 ? 'var(--green)' : p.cvr >= .25 ? 'var(--amber)' : 'var(--muted)';
+    const scoreBar = `<div class="score-row">
+      <span class="score-num">${p.sc.toFixed(2)}</span>
+      <div class="score-bg"><div class="score-fg" style="width:${p.sc*100}%;"></div></div>
+    </div>`;
+    return `<tr>
+      <td>${brand}</td>
+      <td style="font-weight:600;color:var(--text);">${p.n}</td>
+      <td style="color:var(--muted);">${p.m} 2026</td>
+      <td>${cls}</td>
+      <td>${promo}</td>
+      <td style="text-align:right;font-weight:700;color:var(--text2);">$${p.s.toLocaleString('es-MX')}</td>
+      <td style="text-align:right;">${p.u}</td>
+      <td style="text-align:right;color:var(--muted);">$${p.p}</td>
+      <td style="text-align:right;font-weight:700;color:${cvrCol};">${(p.cvr*100).toFixed(1)}%</td>
+      <td style="text-align:right;">${p.tr}</td>
+      <td>${scoreBar}</td>
+    </tr>`;
+  }).join('');
+}
+
+// Init
+renderProds(prods);
+</script>
+</body>
+</html>
